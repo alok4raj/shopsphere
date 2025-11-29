@@ -1,0 +1,76 @@
+{
+  "placeholderImages": [
+    {
+      "id": "product-1",
+      "description": "A modern smartphone with a sleek design.",
+      "imageUrl": "https://images.unsplash.com/photo-1761907174062-c8baf8b7edb3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzbWFydHBob25lJTIwdGVjaHxlbnwwfHx8fDE3NjM5MjI0NTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartphone tech"
+    },
+    {
+      "id": "product-2",
+      "description": "Wireless over-ear headphones with noise cancellation.",
+      "imageUrl": "https://images.unsplash.com/photo-1667178173387-7e0cb51c0b4f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxoZWFkcGhvbmVzJTIwYXVkaW98ZW58MHx8fHwxNzYzOTE5Mjc1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "headphones audio"
+    },
+    {
+      "id": "product-3",
+      "description": "A stylish and durable backpack for everyday use.",
+      "imageUrl": "https://images.unsplash.com/photo-1673505705657-1c8ee40b2e40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxiYWNrcGFjayUyMHRyYXZlbHxlbnwwfHx8fDE3NjM5NDg5ODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "backpack travel"
+    },
+    {
+      "id": "product-4",
+      "description": "A professional-grade digital camera.",
+      "imageUrl": "https://images.unsplash.com/photo-1588420635201-3a9e2a2a0a07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYW1lcmElMjBwaG90b2dyYXBoeXxlbnwwfHx8fDE3NjM5MzkyNjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "camera photography"
+    },
+    {
+      "id": "product-5",
+      "description": "A classic hardcover novel.",
+      "imageUrl": "https://images.unsplash.com/photo-1587029552319-93525c70c754?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxib29rJTIwcmVhZGluZ3xlbnwwfHx8fDE3NjM5NjIwMDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "book reading"
+    },
+    {
+      "id": "product-6",
+      "description": "A comfortable and stylish cotton t-shirt.",
+      "imageUrl": "https://images.unsplash.com/photo-1753707407133-5af2cc35fd21?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0c2hpcnQlMjBmYXNoaW9ufGVufDB8fHx8MTc2Mzk4NDk5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tshirt fashion"
+    },
+    {
+      "id": "product-7",
+      "description": "A modern smartwatch with health tracking features.",
+      "imageUrl": "https://images.unsplash.com/photo-1664219625223-20c7da833899?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzbWFydHdhdGNoJTIwdGVjaHxlbnwwfHx8fDE3NjQwMDA1MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartwatch tech"
+    },
+    {
+      "id": "product-8",
+      "description": "A powerful and lightweight laptop for professionals.",
+      "imageUrl": "https://images.unsplash.com/photo-1453928582365-b6ad33cbcf64?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bGFwdG9wJTIwY29tcHV0ZXJ8ZW58MHx8fHwxNzYzOTk3NDYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "laptop computer"
+    },
+    {
+      "id": "product-9",
+      "description": "A sleek and modern coffee maker.",
+      "imageUrl": "https://images.unsplash.com/photo-1707241358597-bafcc8a8e73d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb2ZmZWUlMjBtYWtlcnxlbnwwfHx8fDE3NjM4ODc5NTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coffee maker"
+    },
+    {
+      "id": "product-10",
+      "description": "Ergonomic running shoes for all terrains.",
+      "imageUrl": "https://images.unsplash.com/photo-1602190420103-683df5093e86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cnVubmluZyUyMHNob2VzfGVufDB8fHx8MTc2Mzk0NTY5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "running shoes"
+    },
+    {
+      "id": "product-11",
+      "description": "A gourmet dark chocolate bar.",
+      "imageUrl": "https://images.unsplash.com/photo-1641424795072-a108a63c4b1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjaG9jb2xhdGUlMjBmb29kfGVufDB8fHx8MTc2NDAwODMwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chocolate food"
+    },
+    {
+      "id": "product-12",
+      "description": "A minimalist leather wallet.",
+      "imageUrl": "https://images.unsplash.com/photo-1631728052262-e635ccc72995?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2FsbGV0JTIwZmFzaGlvbnxlbnwwfHx8fDE3NjQwMDgzMDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wallet fashion"
+    }
+  ]
+}
